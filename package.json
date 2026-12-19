@@ -1,0 +1,50 @@
+{
+  "name": "dsh-session-courier",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Cross-session collaboration for DeepSeek Harness: a lead assigns tasks to other conversations in the same window, workers report back, and wake-ups can require your approval.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Estrella081211/dsh-session-courier.git"
+  },
+  "homepage": "https://github.com/Estrella081211/dsh-session-courier#readme",
+  "bugs": {
+    "url": "https://github.com/Estrella081211/dsh-session-courier/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "session",
+    "collaboration",
+    "multi-agent",
+    "messaging"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "MARKET_ENTRY.yml",
+    "SUBMISSION.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

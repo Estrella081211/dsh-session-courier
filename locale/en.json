@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session messenger",
+    "description": "Star-shaped collaboration between sessions in one window: a lead assigns work, workers report back, and every wake-up waits for your approval in the sidebar panel.",
+    "detail": "docs/DETAIL.md"
+  }
+}
