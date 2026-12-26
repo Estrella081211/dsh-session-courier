@@ -20,7 +20,7 @@ import { join } from 'node:path'
 export const name = 'session-messenger'
 
 /** Services required before the tools and routes can mount. */
-export const inject = ['tools', 'agents', 'sessions', 'systemPrompt', 'webServer', 'timer']
+export const inject = ['tools', 'agents', 'sessions', 'systemPrompt', 'webServer', 'std:timer']
 
 const PENDING_TTL_MS = 30 * 60 * 1000
 const MESSAGE_TTL_MS = 7 * 24 * 60 * 60 * 1000
